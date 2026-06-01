@@ -1,0 +1,27 @@
+{
+  "name": "Buidlr - Build Apps with AI",
+  "short_name": "Buidlr",
+  "description": "AI-powered app builder. Describe, generate, and deploy web applications using conversational AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#2dd4bf",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "apple touch icon"
+    }
+  ]
+}
